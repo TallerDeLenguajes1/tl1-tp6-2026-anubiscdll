@@ -9,7 +9,11 @@ using System.Runtime.InteropServices.Marshalling;
 //b = a;
 //Console.WriteLine("valor de a:"+a);
 //Console.WriteLine("valor de b:"+b);
-string input;
+//
+// Ejercicio 1
+//
+
+string input; 
 Console.WriteLine("Ingrese un número");
 input = Console.ReadLine();
 int numero;
