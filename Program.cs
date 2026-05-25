@@ -37,3 +37,9 @@ if (numero < 10)
     Console.WriteLine("El inverso del número ingresado es: "+aux);
 }
 
+//
+//  Ejercicio 3 calculadoraV2
+// 
+
+// se necesita valor absoluta, cuadrado, raiz, sin , cos, entero de un float
+float num;
